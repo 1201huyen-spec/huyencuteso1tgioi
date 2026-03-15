@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thông Tin Sinh Viên</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f0f2f5;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .card {
+            background-color: #fff;
+            width: 800px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            border: 1px solid #e0e0e0;
+        }
+
+        /* Phần Header màu xanh */
+        .card-header {
+            background-color: #3b82f6;
+            color: white;
+            padding: 12px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        .user-icon {
+            background-color: rgba(255, 255, 255, 0.2);
+            padding: 4px 8px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        /* Phần nội dung chính */
+        .card-body {
+            display: flex;
+            padding: 20px;
+        }
+
+        /* Cột trái: Ảnh đại diện và thông tin tóm tắt */
+        .profile-section {
+            width: 30%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            border-right: 1px solid #e0e0e0;
+            padding-right: 20px;
+        }
+
+        .avatar {
+            width: 120px;
+            height: 120px;
+            background-color: #93c5fd;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 15px;
+            font-size: 60px;
+            color: white;
+        }
+
+        .profile-section h3 {
+            font-size: 18px;
+            color: #333;
+            margin-bottom: 5px;
+            text-align: center;
+        }
+
+        .profile-section p {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        .badge-status {
+            background-color: #22c55e;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        /* Cột phải: Thông tin chi tiết */
+        .details-section {
+            width: 70%;
+            padding-left: 20px;
+        }
+
+        .detail-row {
+            display: flex;
+            padding: 10px 0;
+            border-bottom: 1px solid #f0f0f0;
+            align-items: center;
+        }
+
+        .detail-row:last-child {
+            border-bottom: none;
+        }
+
+        .detail-label {
+            width: 150px;
+            font-size: 14px;
+            color: #555;
+        }
+
+        .detail-value {
+            flex: 1;
+            font-size: 14px;
+            color: #333;
+            font-weight: 500;
+        }
+
+        /* Giả lập ô input cho ngày sinh */
+        .date-input {
+            border: 1px solid #ccc;
+            padding: 6px 10px;
+            border-radius: 4px;
+            background-color: #f9f9f9;
+            color: #555;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        /* Phần Footer chứa nút bấm */
+        .card-footer {
+            padding: 15px 20px;
+            border-top: 1px solid #e0e0e0;
+            display: flex;
+            justify-content: flex-end;
+            gap: 10px;
+            background-color: #fafafa;
+        }
+
+        .btn {
+            padding: 8px 20px;
+            border-radius: 4px;
+            font-size: 14px;
+            cursor: pointer;
+            border: none;
+            font-weight: 500;
+        }
+
+        .btn-edit {
+            background-color: #3b82f6;
+            color: white;
+        }
+
+        .btn-edit:hover {
+            background-color: #2563eb;
+        }
+
+        .btn-save {
+            background-color: #f3f4f6;
+            color: #4b5563;
+            border: 1px solid #d1d5db;
+        }
+
+        .btn-save:hover {
+            background-color: #e5e7eb;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="card-header">
+            <span>THÔNG TIN SINH VIÊN</span>
+            <span class="user-icon">👤 ▾</span>
+        </div>
+
+        <div class="card-body">
+            <div class="profile-section">
+                <div class="avatar">👤</div>
+                <h3>NGUYỄN VĂN A</h3>
+                <p>Mã SV: SV12345</p>
+                <span class="badge-status">ĐANG HỌC</span>
+            </div>
+
+            <div class="details-section">
+                <div class="detail-row">
+                    <div class="detail-label">Họ và tên:</div>
+                    <div class="detail-value">Nguyễn Văn A</div>
+                </div>
+                <div class="detail-row">
+                    <div class="detail-label">Mã số sinh viên:</div>
+                    <div class="detail-value">SV12345</div>
+                </div>
+                <div class="detail-row">
+                    <div class="detail-label">Ngày sinh:</div>
+                    <div class="detail-value">
+                        <span class="date-input">📅 01/01/2000</span>
+                    </div>
+                </div>
+                <div class="detail-row">
+                    <div class="detail-label">Giới tính:</div>
+                    <div class="detail-value">Nam</div>
+                </div>
+                <div class="detail-row">
+                    <div class="detail-label">Chuyên ngành:</div>
+                    <div class="detail-value">Kỹ thuật Phần mềm</div>
+                </div>
+                <div class="detail-row">
+                    <div class="detail-label">Lớp:</div>
+                    <div class="detail-value">KTPM-K45</div>
+                </div>
+                <div class="detail-row">
+                    <div class="detail-label">Khoa:</div>
+                    <div class="detail-value">Công nghệ Thông tin</div>
+                </div>
+                <div class="detail-row">
+                    <div class="detail-label">Email sinh viên:</div>
+                    <div class="detail-value">nguyen.van.a@sv.edu.vn</div>
+                </div>
+                <div class="detail-row">
+                    <div class="detail-label">Số điện thoại:</div>
+                    <div class="detail-value">0912 345 678</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card-footer">
+            <button class="btn btn-edit">Chỉnh sửa</button>
+            <button class="btn btn-save">Lưu</button>
+        </div>
+    </div>
+
+</body>
+</html>
